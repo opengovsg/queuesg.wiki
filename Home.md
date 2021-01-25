@@ -1,1 +1,1 @@
-Welcome to the hackathon-queue wiki!
+Welcome to Queue! This quick start guide will get you up and running in approximately ten (10) minutes.
