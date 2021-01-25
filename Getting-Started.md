@@ -11,6 +11,10 @@ Before we start, you will need to set up an account on these third-party platfor
 
 Please ensure that you have created an account on at least 1. and 2. before proceeding.
 
+For Trello and Netlify, they offer a very generous free tier that should suffice for most small scale use cases e.g. up to 150 daily tickets. In the event that you have a larger use case, you may be charged for Netlify's Serverless Function Invocation as [listed here](https://www.netlify.com/pricing/).
+
+If you require SMS reminders, you will need to pay for [Twilio's SMS](https://www.twilio.com/sms/pricing/sg) and to upgrade [Zapier](https://zapier.com/pricing) based on your usage volume
+
 ### Overview of Steps
 
 1. Configuring of Trello Board as a Queue, with multiple lists for each ticket status.
