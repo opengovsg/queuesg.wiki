@@ -51,3 +51,25 @@ How long each person the queue is expected to take. Defaults to 3 i.e. 3 minutes
 Is the Trello board you are on a public or private board. Defaults to False i.e. private board
 
 [[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/netlify-configurations.png|alt=]]
+
+## 4. Wait For Deployment To Complete
+It may take a few minutes for your new website to be deployed or launched. 
+
+Once it is up, you will see your site on the Netlify Dashboard that is similar to 
+
+![Netlify Deployed](https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/netlify-deployed.png)
+
+Visit the URL listed under your Netlify App name to see your new website. In the case above, the URL is "https://gifted-carson-0386a7.netlify.app"
+
+**Pro Tips:**
+
+- Don't like the name or URL of your website? No worries. We will guide you how to change that in the next step.
+
+### Summary
+At this stage, you should
+
+1. Have deployed a queue website on Netlify
+2. Cloned this GitHub repository into your own account
+3. Visited your new queue Website. Hurray!
+
+You are now ready for the next step: [Configuring Your New Queue](https://github.com/datagovsg/hackathon-queue/wiki/configuring-your-new-queue)
