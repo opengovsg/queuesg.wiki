@@ -12,5 +12,6 @@ If you have not created a Trello account, please do so at (https://trello.com)[h
 
 2. This queue name will be shown to the participants within the queue and in the SMS reminders. 
 
-- We recommend choosing a name that is short and easy to read.
-- We recommend that the name is less than 30 characters long.
+**Pro Tips:**
+- Choosing a name that is short and easy to read.
+- The length of the name should ideally be less than 30 characters long.
