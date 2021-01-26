@@ -8,7 +8,7 @@ If you have not created a Trello account, please do so at (https://trello.com)[h
 ### Change your Board Name
 
 1. Click your board name (in the image below, the name is "MPS"), and change it to your queue name.
-[[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/trello-change-board-name.png|alt=Trello Change Board Name =320]]
+[[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/trello-change-board-name.png|alt=Trello Change Board Name =320x200]]
 
 2. This queue name will be shown to the participants within the queue and in the SMS reminders. 
 
