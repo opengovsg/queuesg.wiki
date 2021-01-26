@@ -26,34 +26,28 @@ Login and authorise Netlify for access to your GitHub account.
 
 The name of the cloned/forked Github Repository in your account.
 
-**Trello Board ID**
-
+#### Trello Board ID
 Trello board ID from the [previous step](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
-** Trello API Key**
-
+#### Trello API Key
 Trello API Key from the [previous step](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
-** Trello API Token**
-
+#### Trello API Token
 Trello API Token from the [previous step](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
-**Refresh Interval (in milliseconds)**
-
+#### Refresh Interval (in milliseconds)
 How frequently the website refreshes to reflect the latest queue number. Defaults to 5000 i.e. 5 seconds
 
 - Note that each time the website refreshes, we invoke Netlify serverless functions. As a result, the shorter the refresh interval, the more often we will invoke these functions. If you exceed the Netlify free tier, you will be charged additional fees.
 
 - We recommend setting the Refresh Interval to a minimum of 3000. If you run a large queue and wish to stay within the free tier, we recommend increasing the Refresh Interval to 10000 or more.
 
-**Waiting Time (in minutes)**
-
+#### Waiting Time (in minutes)
 How long each person the queue is expected to take. Defaults to 3 i.e. 3 minutes
 
 - We use this to inform the participant approximately how long they will need to wait for. For example, if there are 5 persons in front of them, we will display 15 minutes.
 
-**Public Board**
-
+#### Public Board
 Is the Trello board you are on a public or private board. Defaults to False i.e. private board
 
 [[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/netlify-configurations.png|alt=]]
