@@ -1,0 +1,1 @@
+If you have not created a Trello account, please do so at (https://trello.com)[https://trello.com] before proceeding
