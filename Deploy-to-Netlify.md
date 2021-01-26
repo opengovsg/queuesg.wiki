@@ -18,3 +18,10 @@ Login and authorise Netlify for access to your GitHub account.
 - Before Netlify deploys the website, it will clone (or in engineering terms, fork) this repository into your GitHub Account.
 - It will then use the code found in your GitHub Account to deploy the website.
 - This means that you could modify the code in your GitHub account and launch the website, if there is a need to.
+
+## 3. Add Your Configurations and Click "Save & Deploy"
+
+Available Configurations:
+--------------------------------------
+Configuration Name|What It Does
+--------------------------------------
