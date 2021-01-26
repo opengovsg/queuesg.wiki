@@ -4,6 +4,7 @@
 - [Getting Started](https://github.com/datagovsg/hackathon-queue/wiki/Getting-Started)
 - [Configuring Trello](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello)
 - [Deploy to Netlify](https://github.com/datagovsg/hackathon-queue/wiki/deploy-to-netlify)
+- [Configuring Your New Queue](https://github.com/datagovsg/hackathon-queue/wiki/configuring-your-new-queue)
 
 **Contribute**
 - [Contributing Guide](https://github.com/datagovsg/hackathon-queue/blob/master/CONTRIBUTING.md)
