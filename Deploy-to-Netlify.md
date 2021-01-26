@@ -22,6 +22,6 @@ Login and authorise Netlify for access to your GitHub account.
 ## 3. Add Your Configurations and Click "Save & Deploy"
 
 Available Configurations:
---------------------------------------
-Configuration Name|What It Does
---------------------------------------
+
+|Configuration Name|What It Does|
+|------------------|------------|
