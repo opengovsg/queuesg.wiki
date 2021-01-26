@@ -1,12 +1,12 @@
 If you have not created a Trello account, please do so at https://trello.com before proceeding.
 
-### 1. Clone the "Template Board" into your own account
+## 1. Clone the "Template Board" into your own account
 
 a. Visit our template board at https://trello.com/b/pft9xKlh/template-board
 
 b. Open the board's menu, then click "More" and choose "Copy Board." When a board is copied, we'll copy cards and their descriptions.
 
-### 2. Change your Board Name
+## 2. Change your Board Name
 
 a. Click your board name (in the image below, the name is "MPS"), and change it to your queue name.
 
@@ -18,7 +18,7 @@ b. This queue name will be shown to the participants within the queue and in the
 - Choosing a name that is short and easy to read.
 - The length of the name should ideally be less than 30 characters long.
 
-### 3. Get the API key, API token and Board ID
+## 3. Get the API key, API token and Board ID
 
 a. To retrieve the API Key and API Token, please refer to and complete the walkthrough found in the section titled **"Authentication and Authorization"** at https://developer.atlassian.com/cloud/trello/guides/rest-api/api-introduction.
 
