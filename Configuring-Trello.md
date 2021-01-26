@@ -25,3 +25,8 @@ a. To retrieve the API Key and API Token, please refer to and complete the walkt
 b. To retrieve the Board ID, you can look at the URL of your board, which would look similar to https://trello.com/b/zlksMWQT/mps. Note that the board ID in this instance is **"zlksMWQT"**
 
 [[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/trello-board-id.png|alt=]]
+
+## Summary
+At this stage, you should
+1. Have created a template Trello board that you will be using as the admin panel for your queue
+2. Know your **API Key**, **API Token** and **Board ID**
