@@ -1,6 +1,9 @@
 ## Table of Contents
 
-**Setup Your Own Queue Management System**
+**Quickstart Guide**
+- [Instructions](https://github.com/datagovsg/hackathon-queue/wiki/Instructions)
+
+**Self-hosted Guide**
 - [Getting Started](https://github.com/datagovsg/hackathon-queue/wiki/Getting-Started)
 - [Configuring Trello](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello)
 - [Deploy to Netlify](https://github.com/datagovsg/hackathon-queue/wiki/deploy-to-netlify)
