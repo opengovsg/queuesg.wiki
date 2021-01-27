@@ -4,7 +4,7 @@ Queue is an open source project for creating a simple queue management system. T
 
 There are 2 options for getting started with Queue:
 
-#### Option 1 - Connect your Trello to Queue (Recommended)
+#### Option 1 - Quickstart (Recommended)
 
 This is quickest and easiest way to get started. You will be guided through creating a queue management board on Trello and connecting it to our queue frontend. For details see our [Quickstart Guide](https://github.com/datagovsg/hackathon-queue/wiki/Getting-Started).
 
