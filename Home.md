@@ -6,7 +6,7 @@ There are 2 options for getting started with Queue:
 
 #### Option 1 - Quickstart (Recommended)
 
-This is quickest and easiest way to get started. You will be guided through creating a queue management board on Trello and connecting it to our queue frontend. For details see our [Quickstart Guide](https://github.com/datagovsg/hackathon-queue/wiki/Getting-Started).
+This is quickest and easiest way to get started. You will be guided through creating a queue management board on Trello and connecting it to our queue frontend. For details see our [Quickstart Guide](https://github.com/datagovsg/hackathon-queue/wiki/Instructions).
 
 #### Option 2 - Setup self-hosted Queue
 
