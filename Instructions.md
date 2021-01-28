@@ -2,25 +2,37 @@
 
 ## Requirements
 
-Before we start, you will need to set up an account on these third-party platforms:
+Before we start, you will need to set up an account on [Trello](https://trello.com) before proceeding. This will the backend admin interface for your queue. 
 
-1. [GitHub](https://github.com): Source Code Repository. We use this to store the codebase.
-2. [Trello](https://trello.com): Backend Queue Management System. We recommend cloning our [template Trello board](https://trello.com)
-3. [Netlify](https://netlify.com): Frontend website hosting
+## 1. Clone the "Template Board" into your own account
 
-For GitHub, the free tier will be sufficient.
+a. Visit our template board at https://trello.com/b/pft9xKlh/template-board
 
-For Trello and Netlify, they offer a very generous free tier that should suffice for most small scale use cases e.g. up to 150 daily tickets. In the event that you have a larger use case, you may be charged for Netlify's Serverless Function Invocation as [listed here](https://www.netlify.com/pricing/).
+b. Click the green "Create Board from Template" Button, set the Title and click "Create"
+//Add image
 
-Please ensure that you have created an account on at least 1, 2 and 3 before proceeding.
+c. You should now on your new board's screen. Feel to change the title of the board. Do not change the status words like [PENDING], [ALERT], [DONE], [MISSED]
 
-#### OPTIONAL: Required if you need to send SMS reminders
-4. [Zapier](https://zapier.com): Integrating your Trello board with Twilio.
-5. [Twilio](https://twilio.com): Platform for sending SMS.
+## 2. Share Board with Queue
 
-If you require SMS reminders, you will need to pay for [Twilio's SMS](https://www.twilio.com/sms/pricing/sg) and to upgrade [Zapier](https://zapier.com/pricing) based on your usage volume
+a. To allow Queue to read from board invite our admin account.
 
-## Summary
-At this stage, you should have accounts created and ready for 1, 2 and 3. If you need SMS reminders, you should have created accounts for 4 and 5 as well.
+b. Click the "Invite" button and invite our admin email "queue@open.gov.sg", then click "Send Invitation"
+//add image
 
-You are now ready for the next step: [Configuring Trello](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello)
+## 3. Get your Queue details
+
+a. Your queue is now setup! Now you just need a url and QR Code for users to join. 
+
+b. To get this, copy the shortcode of your board. It will be in the url as shown below.
+//Add image
+
+c. Go to https://queuesg.netlify.app/support and paste the the shortcode. Click "Generate URLs" and you should see the urls for users to join the queue, for the QR Code and for a big screen friendly display of the current queue status. 
+
+
+
+## Conclusion
+
+Congratulations you now have a fully running queue system. Try joining the queue by navigating to the url or scanning the QR code. You should be prompted to enter some details and your card should appear on the Trello board. 
+
+That's it! You can move the card across the different columns and the user's screen will update automatically.
