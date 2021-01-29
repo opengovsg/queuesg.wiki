@@ -34,7 +34,7 @@ c. Go to https://queuesg.netlify.app/support and paste the the shortcode. Click 
 [[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/generate-urls.png|alt=]]
 
 
-## Conclusion
+## Summary
 
 Congratulations you now have a fully running queue system. Try joining the queue by navigating to the url or scanning the QR code. You should be prompted to enter some details and your card should appear on the Trello board. 
 
