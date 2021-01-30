@@ -11,7 +11,7 @@ The button below will launch a simple wizard on Netlify to help guide you in dep
 
 Login and authorise Netlify for access to your GitHub account.
 
-[[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/netlify-connect-to-github.png|alt=]]
+[[https://github.com/opengovsg/queuesg/blob/master/wiki/assets/netlify-connect-to-github.png|alt=]]
 
 **Pro Tips:**
 
@@ -27,13 +27,13 @@ Login and authorise Netlify for access to your GitHub account.
 The name of the cloned/forked Github Repository in your account.
 
 #### Trello Board ID
-Trello board ID from the [previous step](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+Trello board ID from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
 #### Trello API Key
-Trello API Key from the [previous step](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+Trello API Key from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
 #### Trello API Token
-Trello API Token from the [previous step](https://github.com/datagovsg/hackathon-queue/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+Trello API Token from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
 #### Refresh Interval (in milliseconds)
 How frequently the website refreshes to reflect the latest queue number. Defaults to 5000 i.e. 5 seconds
@@ -50,14 +50,14 @@ How long each person the queue is expected to take. Defaults to 3 i.e. 3 minutes
 #### Public Board
 Is the Trello board you are on a public or private board. Defaults to False i.e. private board
 
-[[https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/netlify-configurations.png|alt=]]
+[[https://github.com/opengovsg/queuesg/blob/master/wiki/assets/netlify-configurations.png|alt=]]
 
 ## 4. Wait For Deployment To Complete
 It may take a few minutes for your new website to be deployed or launched. 
 
 Once it is up, you will see your site on the Netlify Dashboard that is similar to 
 
-![Netlify Deployed](https://github.com/datagovsg/hackathon-queue/blob/master/wiki/assets/netlify-deployed.png)
+![Netlify Deployed](https://github.com/opengovsg/queuesg/blob/master/wiki/assets/netlify-deployed.png)
 
 Visit the URL listed under your Netlify App name to see your new website. In the case above, the URL is "https://gifted-carson-0386a7.netlify.app"
 
@@ -72,4 +72,4 @@ At this stage, you should
 2. Cloned this GitHub repository into your own account
 3. Visited your new queue Website. Hurray!
 
-You are now ready for the next step: [Configuring Your New Queue](https://github.com/datagovsg/hackathon-queue/wiki/configuring-your-new-queue)
+You are now ready for the next step: [Configuring Your New Queue](https://github.com/opengovsg/queuesg/wiki/configuring-your-new-queue)
