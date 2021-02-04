@@ -12,4 +12,10 @@ By default, Netlify automatically generated a name for your site. Let’s update
 
 ## Changing the Subdomain Name in Netlify
 
+By default, Netlify creates a random subdomain e.g. love-hope-game.netlify.app.
+
+You can change a site’s default Netlify subdomain by selecting the **Options** button next to the subdomain in the **Custom domains panel**, then selecting **Edit site name** in the dropdown.
+
 ## Custom Domain Name
+
+If you want to use a custom domain name e.g. queue.example.com, you can follow the documentation found here to configure a custom domain name: [https://docs.netlify.com/domains-https/custom-domains/#assign-a-domain-to-a-site](https://docs.netlify.com/domains-https/custom-domains/#assign-a-domain-to-a-site)
