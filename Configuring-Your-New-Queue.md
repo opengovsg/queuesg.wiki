@@ -8,7 +8,7 @@ If you are happy with a random URL, please feel free to skip this step.
 
 By default, Netlify automatically generated a name for your site. Let’s update that by visiting the **"settings"** tab and clicking **“Change site name”**:
 
-![https://cdn.netlify.com/eb124a66134af5ebe3cd37ce794e03a12368151a/22db2/img/blog/done-2.png]()
+![Netlify Change Site Name](https://cdn.netlify.com/eb124a66134af5ebe3cd37ce794e03a12368151a/22db2/img/blog/done-2.png)
 
 ## Changing the Subdomain Name in Netlify
 
