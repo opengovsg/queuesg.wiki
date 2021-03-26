@@ -14,7 +14,7 @@ For Trello and Netlify, they offer a very generous free tier that should suffice
 
 Please ensure that you have created an account on at least 1, 2 and 3 before proceeding.
 
-#### OPTIONAL: Required if you need to send SMS reminders
+#### [Coming Soon] OPTIONAL: Required if you need to send SMS reminders
 4. [Zapier](https://zapier.com): Integrating your Trello board with Twilio.
 5. [Twilio](https://twilio.com): Platform for sending SMS.
 
