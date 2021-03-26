@@ -1,4 +1,4 @@
-**Welcome to Queue! This quick start guide will get you up and running in approximately ten (10) minutes.**
+**Welcome to Queue! This Getting Started guide will get you up and running in approximately ten (10) minutes.**
 
 ## Requirements
 
