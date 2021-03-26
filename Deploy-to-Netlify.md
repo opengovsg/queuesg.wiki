@@ -26,6 +26,18 @@ Login and authorise Netlify for access to your GitHub account.
 
 The name of the cloned/forked Github Repository in your account.
 
+#### App Name
+- Name of the application
+
+#### Expiration Duration
+- Duration of the admin login token. This determines how you long after you login before you need to login again. Default: `1hour`
+
+#### Scopes
+- Permissions that the admin panel will have to interact with your Trello board. Default: `read,write`
+
+#### Redirect Url
+- URL to redirect the user to after the user authorises on Trello. e.g. `https://example.com/admin/callback`
+
 #### Trello Board ID
 - Trello board ID from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
