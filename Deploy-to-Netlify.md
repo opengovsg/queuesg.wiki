@@ -27,16 +27,16 @@ Login and authorise Netlify for access to your GitHub account.
 The name of the cloned/forked Github Repository in your account.
 
 #### Trello Board ID
-Trello board ID from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+- Trello board ID from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
 #### Trello API Key
-Trello API Key from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+- Trello API Key from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
 #### Trello API Token
-Trello API Token from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
+- Trello API Token from the [previous step](https://github.com/opengovsg/queuesg/wiki/Configuring-Trello#3-get-the-api-key-api-token-and-board-id)
 
 #### Refresh Interval (in milliseconds)
-How frequently the website refreshes to reflect the latest queue number. Defaults to 5000 i.e. 5 seconds
+- How frequently the website refreshes to reflect the latest queue number. Defaults to 5000 i.e. 5 seconds
 
 - Note that each time the website refreshes, we invoke Netlify serverless functions. As a result, the shorter the refresh interval, the more often we will invoke these functions. If you exceed the Netlify free tier, you will be charged additional fees.
 
